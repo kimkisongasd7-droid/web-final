@@ -8,6 +8,7 @@ const CONFIG = {
     { id: "iyun31013-crypto", name: "BOX:Best" },
     { id: "nazign", name: "날씨네(Nal-cine)" },
     { id: "junwoo7420-tech", name: "랜덤 영화 추천" },
-    { id: "030-4aud", name: "SNS 인증" }
+    { id: "030-4aud", name: "SNS 인증" },
+    { id: "yodihtini", name: "만화방" }
   ]
 };
