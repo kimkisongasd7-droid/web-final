@@ -54,7 +54,7 @@
 | sh-tl | 영화 원작 찾기 | https://github.com/kimkisongasd7-droid/web-final/pull/2 |
 | iyun31013-crypto | BOX:Best | https://github.com/kimkisongasd7-droid/web-final/pull/3 |
 | nazign | 날씨네(Nal-cine) | https://github.com/kimkisongasd7-droid/web-final/pull/4 |
-| junwoo7420-tech | 랜덤 영화 추천 | https://github.com/kimkisongasd7-droid/web-final/pull/10 |
+| junwowo7420(위의 junwoo7420-tech 와 동일한 학생이지만 무언가 오류가 발생해 저장소를 새로 만들고 받음) | 랜덤 영화 추천 | https://github.com/kimkisongasd7-droid/web-final/pull/10 |
 | 030-4aud | SNS 인증 | https://github.com/kimkisongasd7-droid/web-final/pull/6 |
 
 ## 첫 사용자 의견과 고친 것
