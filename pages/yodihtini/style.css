@@ -1,0 +1,200 @@
+
+/* 일본 만화 작가 탐색기 스타일 */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #141e30;
+    color: #f5f5f7;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+.manga-main {
+    width: min(1100px, 100%);
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 10px 45px;
+}
+
+.sub-title {
+    color: #4da3ff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(27px, 5vw, 42px);
+    margin: 15px 0;
+}
+
+.hero p {
+    color: #b8c4d8;
+}
+
+.search-section {
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+#search-form {
+    display: flex;
+    gap: 10px;
+}
+
+#search-input {
+    flex: 1;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid #40516d;
+    border-radius: 10px;
+    background: #1f2b44;
+    color: white;
+    font-size: 15px;
+}
+
+#search-form button {
+    padding: 0 25px;
+    border: none;
+    border-radius: 10px;
+    background: #4da3ff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#search-form button:hover {
+    background: #2688ed;
+}
+
+.result-section {
+    min-height: 150px;
+}
+
+#result-status {
+    margin: 20px 0;
+    text-align: center;
+    color: #b8c4d8;
+}
+
+.manga-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.manga-card {
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #1f2b44;
+    border: 1px solid #354663;
+    transition: transform 0.2s;
+}
+
+.manga-card:hover {
+    transform: translateY(-5px);
+}
+
+.manga-card img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background: #111827;
+}
+
+.manga-info {
+    padding: 15px;
+}
+
+.manga-info h3 {
+    font-size: 16px;
+    margin: 0 0 10px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.manga-info p {
+    color: #b8c4d8;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 6px 0;
+}
+
+.author-button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+    background: #4da3ff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.author-button:hover {
+    background: #2688ed;
+}
+
+.author-section {
+    margin-top: 65px;
+}
+
+.author-section h2 {
+    margin-bottom: 25px;
+    font-size: 23px;
+}
+
+.empty-image {
+    display: flex;
+    height: 260px;
+    align-items: center;
+    justify-content: center;
+    color: #9ca3af;
+    background: #111827;
+}
+
+@media (max-width: 750px) {
+    .manga-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .manga-card img,
+    .empty-image {
+        height: 220px;
+    }
+}
+
+@media (max-width: 400px) {
+    .manga-main {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    #search-form {
+        gap: 6px;
+    }
+
+    #search-form button {
+        padding: 0 15px;
+    }
+
+    .manga-card img,
+    .empty-image {
+        height: 180px;
+    }
+
+    .manga-info {
+        padding: 10px;
+    }
+}
