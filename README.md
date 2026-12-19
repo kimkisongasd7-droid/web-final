@@ -20,7 +20,7 @@
 |---|---|---|---|---|
 | TMDB | The Movie DataBase | KEY | TMDB_KEY | 보드, 상세, 박스오피스(포스터) |
 | KOBIS | 영화진흥위원회 | KEY | KOBIS_KEY | 박스오피스 |
-| (플러스원 API) | 도서관 정보나루 | http://data4library.kr/api/libSrchByBook?authKey=[발급받은키]&isbn=[ISBN]&region=[지역코드], http://data4library.kr/api/srchBooks?authKey=[발급받은키]&keyword=[검색어]&pageNo=1&pageSize=10| | 플러스원 |
+| (플러스원 API) | 도서관 정보나루 | http://data4library.kr/api/libSrchByBook?authKey=[발급받은키]&isbn=[ISBN]&region=[지역코드], http://data4library.kr/api/srchBooks?authKey=[발급받은키]&keyword=[검색어]&pageNo=1&pageSize=10| LIBRARY KEY | 플러스원 |
 
 ## 기능 확인표
 | 기능 | 상태(완성, 일부, 없음) | 시연 방법 |
