@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>일본 만화 작가 탐색기</title>
+
+    <link rel="stylesheet" href="../../common.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="site-header"></header>
+
+    <main class="manga-main">
+        <section class="hero">
+            <p class="sub-title">JAPANESE MANGA ARCHIVE</p>
+            <h1>일본 만화 작가 탐색기</h1>
+            <p>좋아하는 만화를 검색하고 작가의 다른 작품도 찾아보세요.</p>
+        </section>
+
+        <section class="search-section">
+            <form id="search-form">
+                <input
+                    type="search"
+                    id="search-input"
+                    placeholder="만화 제목을 입력하세요. 예: 원피스"
+                    aria-label="만화 제목 검색"
+                    required
+                >
+                <button type="submit">검색</button>
+            </form>
+        </section>
+
+        <section class="result-section">
+            <div id="result-status" aria-live="polite"></div>
+            <div id="result" class="manga-grid"></div>
+        </section>
+
+        <section id="author-section" class="author-section" hidden>
+            <h2 id="author-title">작가의 다른 작품</h2>
+            <div id="author-result" class="manga-grid"></div>
+        </section>
+    </main>
+
+    <footer id="site-footer">
+        <p>자료 출처: Google Books API (Google)</p>
+    </footer>
+
+    <script src="../../config.js"></script>
+    <script src="keys.js"></script>
+    <script src="../../common.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
