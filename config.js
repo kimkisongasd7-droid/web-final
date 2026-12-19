@@ -6,6 +6,7 @@ const CONFIG = {
   PAGES: [                      // PR로 받아 Merge한 동료 페이지(받은 뒤 내가 한 줄씩 더함)
     { id: "SH-TL", name: "영화 원작 찾기" },
     { id: "iyun31013-crypto", name: "BOX:Best" },
-    { id: "nazign", name: "날씨네(Nal-cine)" }
+    { id: "nazign", name: "날씨네(Nal-cine)" },
+    { id: "junwoo7420-tech", name: "랜덤 영화 추천" }
   ]
 };
